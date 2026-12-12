@@ -1,4 +1,3 @@
-// projects/libraries/core/foundation/common_time/src/units.rs
 use crate::TimeSpan;
 
 /// Units in seconds (u64) to construct TimeSpan cleanly.

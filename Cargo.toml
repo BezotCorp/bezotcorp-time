@@ -1,9 +1,13 @@
 [package]
-name = "common_time"
+name = "bezotcorp-time"
 version = "0.1.0"
 edition = "2024"
-description = "A library for common time utilities."
+description = "Clock abstractions, test clocks, durations, retry backoff, and asynchronous timeout utilities."
 license = "Apache-2.0"
+repository = "https://github.com/BezotCorp/bezotcorp-time"
+readme = "README.md"
+keywords = ["time", "clock", "timeout", "backoff", "testing"]
+categories = ["date-and-time", "asynchronous"]
 
 [dependencies]
 chrono = "0.4"
