@@ -1,0 +1,9 @@
+[package]
+name = "common_time"
+version = "0.1.0"
+edition = "2024"
+description = "A library for common time utilities."
+license = "Apache-2.0"
+
+[dependencies]
+chrono = "0.4"
