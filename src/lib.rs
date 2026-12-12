@@ -1,4 +1,16 @@
-// projects/libraries/core/foundation/common_time/src/lib.rs
+//! Clock abstractions, test clocks, durations, retry backoff, and asynchronous timeout utilities.
+//!
+//! # Example
+//!
+//! ```
+//! use bezotcorp_time::TimeSpan;
+//!
+//! let duration = TimeSpan::from_millis(2500);
+//!
+//! assert_eq!(duration.as_secs(), 2);
+//! assert_eq!(duration.as_duration().as_millis(), 2500);
+//! ```
+
 pub mod backoff;
 pub mod clock;
 pub mod fake_clock;
